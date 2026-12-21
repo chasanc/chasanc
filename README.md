@@ -10,6 +10,7 @@
 | --- | --- |
 | [internal-ai-platform](https://github.com/chasanc/internal-ai-platform) | Reference internal AI platform: evals with CI gates, LiteLLM gateway, YAML tool registry, support-triage service (synthetic data) |
 | [doorward](https://github.com/chasanc/doorward) | Open-source user, group and permission management with REST and gRPC (NestJS, Next.js, PostgreSQL) |
+| [fenced-rag](https://github.com/chasanc/fenced-rag) | Restricted RAG reference: Postgres/pgvector knowledge base where each answer stays inside its fence, with cited answers, refusals, a Next.js chat UI and an eval harness |
 | [parse-then-llm](https://github.com/chasanc/parse-then-llm) | Two-tier invoice extraction: deterministic PyMuPDF parser first, LLM fallback only when unsure (NestJS, Postgres, eval suite) |
 | [doorward-infra](https://github.com/chasanc/doorward-infra) | Trunk-based ECS/ECR CI/CD (GitHub OIDC, immutable image promotion) and AWS Terraform for doorward |
 | [lakehouse-to-pg](https://github.com/chasanc/lakehouse-to-pg) | Local dbt + DuckDB lakehouse (bronze/silver/gold) with config-driven gold-to-PostgreSQL sync |
