@@ -1,8 +1,8 @@
 ### About
 
-- Working on: [internal-ai-platform](https://github.com/chasanc/internal-ai-platform), eval-gated models and governed tools; [doorward](https://github.com/chasanc/doorward), user and permission management
+- Working on: [internal-ai-platform](https://github.com/chasanc/internal-ai-platform), eval-gated models and governed tools; [fenced-rag](https://github.com/chasanc/fenced-rag), a RAG assistant with access limits enforced in SQL
 - Interested in: internal AI platforms, unattended agent workflows, developer tooling
-- Ask me about: model evals, LiteLLM gateways, Claude Code hooks, Docker, NestJS, Next.js, .NET
+- Ask me about: .NET, NestJS, Next.js, model evals, LiteLLM gateways, Claude Code hooks, Docker
 
 ### Projects
 
@@ -14,7 +14,6 @@
 | [parse-then-llm](https://github.com/chasanc/parse-then-llm) | Two-tier invoice extraction: deterministic PyMuPDF parser first, LLM fallback only when unsure (NestJS, Postgres, eval suite) |
 | [doorward-infra](https://github.com/chasanc/doorward-infra) | Trunk-based ECS/ECR CI/CD (GitHub OIDC, immutable image promotion) and AWS Terraform for doorward |
 | [lakehouse-to-pg](https://github.com/chasanc/lakehouse-to-pg) | Local dbt + DuckDB lakehouse (bronze/silver/gold) with config-driven gold-to-PostgreSQL sync |
-| [order-invoice-manager](https://github.com/chasanc/order-invoice-manager) | Order and invoice app: Next.js, .NET 8 API, PostgreSQL, JWT auth, Docker |
 | [agent-docker](https://github.com/chasanc/agent-docker) | Headless Claude Code in Docker with a systemd timer for unattended jobs |
 | [agent-docker-review-requested](https://github.com/chasanc/agent-docker-review-requested) | Personal AI reviewer that comments on PRs you are asked to review |
 | [no-ticket-comments](https://github.com/chasanc/no-ticket-comments) | Claude Code and Cursor hook that keeps ticket IDs out of code comments |
@@ -22,4 +21,4 @@
 
 ### Stack
 
-Python · TypeScript · Node.js · React · C# / .NET · PostgreSQL · AWS · Docker · Linux
+C# / .NET · TypeScript · Node.js · React · PostgreSQL · Python · AWS · Docker · Linux
