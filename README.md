@@ -9,6 +9,7 @@
 | Project | What it does |
 | --- | --- |
 | [internal-ai-platform](https://github.com/chasanc/internal-ai-platform) | Reference internal AI platform: evals with CI gates, LiteLLM gateway, YAML tool registry, support-triage service (synthetic data) |
+| [rejoin](https://github.com/chasanc/rejoin) | PoC: two-way Salesforce ↔ SQL Server sync in .NET 10 that catches up after a stop with nothing lost or duplicated (Pub/Sub API, Change Data Capture, outbox, Apex) |
 | [doorward](https://github.com/chasanc/doorward) | Open-source user, group and permission management with REST and gRPC (NestJS, Next.js, PostgreSQL) |
 | [fenced-rag](https://github.com/chasanc/fenced-rag) | Restricted RAG reference: Postgres/pgvector knowledge base where each answer stays inside its fence, with cited answers, refusals, a Next.js chat UI and an eval harness |
 | [parse-then-llm](https://github.com/chasanc/parse-then-llm) | Two-tier invoice extraction: deterministic PyMuPDF parser first, LLM fallback only when unsure (NestJS, Postgres, eval suite) |
