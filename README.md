@@ -1,8 +1,8 @@
 ### About
 
-- Working on: [internal-ai-platform](https://github.com/chasanc/internal-ai-platform), eval-gated models and governed tools; [fenced-rag](https://github.com/chasanc/fenced-rag), a RAG assistant with access limits enforced in SQL
+- Working on: [internal-ai-platform](https://github.com/chasanc/internal-ai-platform), eval-gated models and governed tools; [fenced-rag](https://github.com/chasanc/fenced-rag), a RAG assistant with access limits enforced in SQL; [rejoin](https://github.com/chasanc/rejoin), a two-way Salesforce and SQL Server sync
 - Interested in: internal AI platforms, unattended agent workflows, developer tooling
-- Ask me about: .NET, NestJS, Next.js, model evals, LiteLLM gateways, Claude Code hooks, Docker
+- Ask me about: .NET, NestJS, Next.js, Salesforce integration, model evals, LiteLLM gateways, Claude Code hooks, Docker
 
 ### Projects
 
@@ -22,4 +22,4 @@
 
 ### Stack
 
-C# / .NET · TypeScript · Node.js · React · PostgreSQL · Python · AWS · Docker · Linux
+C# / .NET · TypeScript · Node.js · React · PostgreSQL · SQL Server · Python · AWS · Docker · Linux
